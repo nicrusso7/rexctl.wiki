@@ -11,5 +11,5 @@ This version uses the open-source [Spotmicro](https://www.thingiverse.com/thing:
 4. 12x MG996R servo motor
 
 # Considerations
-The robot is able to stand still with no issue, assuming the standard positions tested in the simulations.
-However the (very cheap) servo motors are really unreliable when they run a control policy, being unable to sustain the robot weight.     
+The robot is able to stand still and assume the static poses as tested in the simulations.
+However the cheap servo motors required by the design are unreliable and the calibration of shoulder, leg and foot joints is quite difficult.     
